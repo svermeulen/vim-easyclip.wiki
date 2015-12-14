@@ -7,7 +7,7 @@ This page is intended to be a reference for the future development.
 
 Visual mode paste is pasting a previously yanked/cut text over an area selected in Visual mode.
 
-vim-easyclip implements Visual mode paste via `EasyClip#Paste#PasteTextVisualMode()` function.    
+vim-easyclip implements Visual mode paste via `EasyClip#Paste#PasteTextVisualMode()` function.
 It can be found in [autoload/EasyClip/Paste.vim](https://github.com/svermeulen/vim-easyclip/blob/master/autoload/EasyClip/Paste.vim) file.
 
 In general this function works as follows:
@@ -126,7 +126,7 @@ Thus one can assume that EOL characters are never really included in the selecti
 If a selected area is deleted in this mode, the cursor is placed on the next character after the last character of the first line of the selection.
 
 Except if the first line of the selection ends at the last non-EOL character or at the EOL character of a line,
-then the cursor is placed on the previous character before the first character of the first line the selection.    
+then the cursor is placed on the previous character before the first character of the first line the selection.
 
 **Edge cases**
 - When the first line of the selection ends at the last non-EOL character of a line.
