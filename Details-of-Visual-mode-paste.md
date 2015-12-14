@@ -173,6 +173,8 @@ line three
 In this example the first line of the selection doesn't end at the EOL character or
 at the last non-EOL character of the line, but the second line of the selection ends at the EOL character.
 
+Pending fix is included in PR [#70](https://github.com/svermeulen/vim-easyclip/pull/70).
+
 Command to prepare the example file: `jfidwkh`    
 Command: `fi<C-V>wjygvp`    
 Expected results:
