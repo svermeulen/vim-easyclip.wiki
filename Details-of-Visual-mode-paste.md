@@ -47,7 +47,7 @@ Note that EOL at the end of file is never deleted.
 
 **Edge cases**
 - When the selection ends at the last non-EOL character of a line.
-- When the selection ends at the last character of the last line.
+- When the selection ends at the EOL character of the last line.
 - When the selection is one of the two above and the first character of the selection and
   the previous character before the first character of the selection are on separate lines.
 
