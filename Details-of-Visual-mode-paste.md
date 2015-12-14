@@ -171,7 +171,8 @@ line three
 **Example why only the first line of the selection is important**
 
 In this example the first line of the selection doesn't end at the EOL character or
-at the last non-EOL character of the line, but the second line of the selection ends at the EOL character.
+at the last non-EOL character of the first line of file, but the second line of the selection ends
+at the EOL character of the second line of file.
 
 Pending fix is included in PR [#70](https://github.com/svermeulen/vim-easyclip/pull/70).
 
