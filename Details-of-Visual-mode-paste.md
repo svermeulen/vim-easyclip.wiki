@@ -16,7 +16,7 @@ In general this function works as follows:
 - delete the selected area (`normal! "_d`),
 - paste the previously yanked/cut text via `EasyClip#Paste#PasteText()` function.
 
-By default pasting is done before the following text. However, there are subtle differences
+By default, pasting is done before the following text. However, there are subtle differences
 in Visual mode operations that can cause pasting to be done after the preceding text.
 
 ## Analysis of Visual modes specifics
