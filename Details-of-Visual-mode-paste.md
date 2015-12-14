@@ -17,7 +17,7 @@ In general this function works as follows:
 - paste the previously yanked/cut text via `EasyClip#Paste#PasteText()` function.
 
 By default, pasting is done before the following text. However, there are subtle differences
-in Visual mode operations that can cause pasting to be done after the preceding text.
+in Visual mode operations that should be treated by pasting after the preceding text.
 
 ## Analysis of Visual modes specifics
 
