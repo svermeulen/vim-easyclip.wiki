@@ -126,7 +126,7 @@ Thus one can assume that EOL characters are never really included in the selecti
 If a selected area is deleted in this mode, the cursor is placed on the next character after the last character of the first line of the selection.
 
 Except if the first line of the selection ends at the last non-EOL character or at the EOL character of a line,
-then the cursor is placed on the previous character before the first character of the first line the selection.
+then the cursor is placed on the previous character before the first character of the first line of the selection.
 
 **Edge cases**
 - When the first line of the selection ends at the last non-EOL character of a line.
