@@ -22,8 +22,7 @@ in Visual mode operations that should be treated by pasting after the preceding 
 ## Analysis of Visual modes specifics
 
 Most of the problems with Visual mode paste arose as edge cases of the deletion in Visual mode.
-All of these problems were fixed by pasting after instead of before.
-It is important to understand specifics of different Visual modes: characterwise, linewise, and blockwise.    
+It is important to understand specifics of different Visual modes: characterwise, linewise, and blockwise.
 See `:help Visual` in Vim for a complete reference.
 
 All examples below operate on the following file:
@@ -41,7 +40,7 @@ If a selected area is deleted in this mode, the cursor is placed on the next cha
 
 Except if the selection ends at the last non-EOL character of a line or at the EOL character of the last line,
 then the cursor is placed on the previous character before the first character of the selection.    
-But if the previous character before the first character of the selection and the first character of the selection are on separate lines, the cursor is placed on the EOL character of the last line of the selection.
+But if the previous character before the first character of the selection and the first character of the selection are on separate lines, then the cursor is placed on the EOL character of the last line of the selection.
 
 Note that EOL at the end of file is never deleted.
 
@@ -94,7 +93,7 @@ Since `EasyClip#Paste#PasteText()` function ends up calling these Vim commands, 
 
 In this mode a selection is made linewise and the selection of each line always starts at the first character of the line and ends at the EOL character of the same line.
 
-If lines are deleted in this mode, then the cursor is placed on the next line after the last line of the selection.
+If lines are deleted in this mode, the cursor is placed on the next line after the last line of the selection.
 
 Except if the selection ends at the last line, then the cursor is placed on the previous line before the first line of the selection.
 
