@@ -53,6 +53,7 @@ Note that EOL at the end of file is never deleted.
 - When the selection ends at the EOL character of the last line.
 - When the selection is one of the two above and the first character of the selection and
   the previous character before the first character of the selection are on separate lines.
+- When the selection ends at the EOL character of a line and the next line is empty (`^$`).
 
 **Example for the first case**
 
@@ -92,6 +93,23 @@ Command: `jvfoygvp`
 Luckily, the third case is handled properly by Vim itself. Both Vim internal put commands `p` and `P` do pasting
 before, when the cursor is placed on the EOL character of an empty line (`^$`).
 Since `EasyClip#Paste#PasteText()` function ends up calling these Vim commands, there is no need for a workaround.
+
+**Example for the fourth case**
+
+Command to prepare the example file: `jD`    
+Command: `lv<End>ygvp`    
+Expected result:
+```
+line one
+
+line three
+```
+Actual result if pasting is done before:
+```
+ine one
+l
+line three
+```
 
 ### Linewise Visual mode
 
