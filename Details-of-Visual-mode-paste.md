@@ -31,6 +31,8 @@ line one
 line two
 line three
 ```
+All commands in examples assume the file is opened in Normal mode and
+the cursor is placed on the first character of the first line.
 
 ### Characterwise Visual mode
 
