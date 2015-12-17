@@ -44,8 +44,7 @@ Except if the selection ends at the last non-EOL character of a line or at the E
 then the cursor is placed on the previous character before the first character of the selection.    
 But if the previous character before the first character of the selection and the first character of the selection are on separate lines, then the cursor is placed on the EOL character of the last line of the selection.
 
-**Current issue:**
-also except if the selection ends at the EOL character of a line and the next line is empty (`^$`),
+Also except if the selection ends at the EOL character of a line and the next line is empty (`^$`),
 then the cursor is placed on the previous character before the first character of the selection.
 
 Note that EOL at the end of file is never deleted.
